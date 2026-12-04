@@ -2,6 +2,10 @@
 
 # Laravel Go Customer.io
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-customer-io?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-customer-io/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-customer-io/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-customer-io/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-customer-io?style=flat-square)](LICENSE.md)
+
 [Customer.io](https://customer.io) client for [Laravel for Go](https://laravel.com/go). It covers both Customer.io APIs:
 
 - **Track API:** identify customers, delete customers and track events.
